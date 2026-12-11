@@ -1,3 +1,3 @@
-# Loan360 Android
+# Loan360 Android – manual edition
 
-Development build. Monthly reducing-balance estimates, confirmed payment recording, manual backup. No personal records in this repository.
+Version 2.1 removes notification and SMS access entirely. Payments must be manually confirmed and recorded. Loan calculations assume fixed rate, monthly interest and unchanged EMI. Manual backups are unencrypted. Development build, not tested on a device.
