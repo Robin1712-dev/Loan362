@@ -1,3 +1,3 @@
 # Loan360 Android
 
-Personal loan tracker. Fixed-rate monthly reducing-balance estimates. Detected payment notifications require confirmation. Do not commit personal loan records or bank credentials. Development build; not yet tested on Android.
+Development build. Monthly reducing-balance estimates, confirmed payment recording, manual backup. No personal records in this repository.
